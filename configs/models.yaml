@@ -1,0 +1,7 @@
+# a list of all models and their full names
+model:
+  gpt4o: 
+    name: "gpt-4o"
+  gpt4.1: 
+    name: "gpt-4.1"
+

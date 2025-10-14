@@ -1,0 +1,9 @@
+OdysseyBench
+Copyright 2025 OdysseyBench Contributors
+
+This product includes software developed at
+OfficeBench (https://github.com/zlwang-cs/OfficeBench).
+
+Some parts of this project are copied from, derived from, or inspired by OfficeBench.
+
+If applicable, additional third-party components and their respective licenses are included in their corresponding directories or

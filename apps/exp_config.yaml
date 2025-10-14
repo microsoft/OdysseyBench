@@ -1,0 +1,20 @@
+experiment:
+  exp_id: "test-mixchat-nomemory_gpt-4o"
+  model_id: "gpt-4o"
+  evaluation: "online"
+  memory: true
+env:
+  max_iter: 50
+model:
+  id: "gpt-4o"
+  name: "gpt-4o"
+  ocr: "pgpt-4o"
+  memory:
+    mode: "no"
+    rag_mode: "dialogutterance"
+    top_k: 25
+    override_task_description: true
+docker:
+  docker_name: "officebench"
+  dockerfile_path: "./docker/Dockerfile"
+prompt_file: "configs/prompts_v2.json"

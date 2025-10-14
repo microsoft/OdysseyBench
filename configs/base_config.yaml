@@ -1,0 +1,31 @@
+# This is a base config file for an experiment (for all tasks within an experiment)
+
+# EXPERIMENT CONFIGS
+experiment:
+  exp_id: "$exp_id"
+  model_id: "$model_id"
+  evaluation: "online" # "online" or "offline", if "offline", fill in the split, TODO: add split
+  memory: True # True or False, if True, fill in the memory config and allow the agent to store memories
+  use_thinking_tokens: False # True or False, if True, the env expects <think>...</think><action>...</action> format
+# TASK CONFIGS
+env:
+  max_iter: 50 # max 20 steps by default
+
+docker:
+  docker_name: "officebench"
+  dockerfile_path: "./docker/Dockerfile"
+
+
+# MODEL CONFIGS
+model:
+  id: "$model_id"
+  name: "$model_name"
+  ocr: "phi35-vision-instruct" # or pytesseract
+  memory:
+    mode: "clean" # If raw_chat, append all chat histories. raw_chat, use_rag, clean
+    rag_mode: "dialogutterance" # summarysession, dialogsession, dialogutterance,summarychunk
+    top_k: 25
+    override_task_description: true # By default false where no memory is used.
+
+
+prompt_file: "$prompt_file"
