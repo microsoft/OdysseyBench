@@ -1,3 +1,7 @@
+# Adapted from OfficeBench (https://github.com/zlwang-cs/OfficeBench)
+# Licensed under the Apache License, Version 2.0.
+# Modified by Microsoft.
+
 from openai import OpenAI
 import time
 import numpy as np
