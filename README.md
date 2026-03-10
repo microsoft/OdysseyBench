@@ -159,8 +159,9 @@ If you found this code useful, please cite the following paper:
 ```
 
 ## Acknowledgements
-
+```
 This project builds on and incorporates material from
 [OfficeBench](https://github.com/zlwang-cs/OfficeBench). See NOTICE.txt
 for attribution details.
+```
 ---
