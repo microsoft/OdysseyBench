@@ -98,7 +98,7 @@ lazy_loader==0.4
 libclang==18.1.1
 libvisualwebarena==0.0.15
 libwebarena==0.0.4
-lxml==5.3.0
+lxml==6.1.0
 Markdown==3.7
 markdown-it-py==3.0.0
 MarkupSafe==3.0.2
